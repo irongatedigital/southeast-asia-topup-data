@@ -1,0 +1,38 @@
+country,operator_brand,airtime,data_or_bundles,airtime_min,airtime_max,currency,more_info
+Bangladesh,Airtel,yes,yes,20,1000,BDT,https://irongatedigital.com/bangladesh-mobile-top-up-api
+Bangladesh,Banglalink,yes,yes,20,1000,BDT,https://irongatedigital.com/bangladesh-mobile-top-up-api
+Bangladesh,Grameenphone,yes,yes,20,1000,BDT,https://irongatedigital.com/bangladesh-mobile-top-up-api
+Bangladesh,Robi,yes,yes,20,1000,BDT,https://irongatedigital.com/bangladesh-mobile-top-up-api
+Bangladesh,Teletalk,yes,no,10,1000,BDT,https://irongatedigital.com/bangladesh-mobile-top-up-api
+Indonesia,AXIS,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,Indosat,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,Smartfren,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,Telkomsel,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,Tri,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,XL,yes,yes,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Indonesia,by.U,yes,no,10000,500000,IDR,https://irongatedigital.com/indonesia-mobile-top-up-api
+Malaysia,Celcom,yes,yes,5,100,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,Digi,yes,yes,5,100,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,Hotlink,no,yes,,,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,Maxis,yes,no,5,100,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,U Mobile,yes,yes,5,100,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,XOX,yes,yes,5,100,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Malaysia,Yes,no,yes,,,MYR,https://irongatedigital.com/malaysia-mobile-top-up-api
+Philippines,DITO,yes,yes,5,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Philippines,Globe,yes,yes,10,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Philippines,Smart,yes,yes,15,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Philippines,Smart Bro,yes,yes,15,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Philippines,Smart Home WiFi,yes,yes,50,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Philippines,TNT,yes,yes,15,1000,PHP,https://irongatedigital.com/philippines-mobile-top-up-api
+Singapore,M1,yes,yes,50,100,SGD,https://irongatedigital.com/singapore-mobile-top-up-api
+Singapore,SIMBA,yes,yes,5,50,SGD,https://irongatedigital.com/singapore-mobile-top-up-api
+Singapore,Singtel,yes,yes,11,51,SGD,https://irongatedigital.com/singapore-mobile-top-up-api
+Singapore,StarHub,no,yes,,,SGD,https://irongatedigital.com/singapore-mobile-top-up-api
+Thailand,AIS 12Call,yes,yes,10,500,THB,https://irongatedigital.com/thailand-mobile-top-up-api
+Thailand,NT,yes,no,10,500,THB,https://irongatedigital.com/thailand-mobile-top-up-api
+Thailand,TrueMove H,yes,yes,10,500,THB,https://irongatedigital.com/thailand-mobile-top-up-api
+Thailand,dtac,yes,yes,10,500,THB,https://irongatedigital.com/thailand-mobile-top-up-api
+Vietnam,MobiFone,yes,no,10000,500000,VND,https://irongatedigital.com/vietnam-mobile-top-up-api
+Vietnam,Vietnamobile,yes,no,10000,500000,VND,https://irongatedigital.com/vietnam-mobile-top-up-api
+Vietnam,Viettel,yes,no,10000,500000,VND,https://irongatedigital.com/vietnam-mobile-top-up-api
+Vietnam,Vinaphone,yes,no,10000,500000,VND,https://irongatedigital.com/vietnam-mobile-top-up-api
