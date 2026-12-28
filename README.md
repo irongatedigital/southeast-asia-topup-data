@@ -4,6 +4,15 @@ Which mobile operators can be topped up in Southeast Asia and Bangladesh, in wha
 
 **Last updated:** 27 December 2026
 
+## Who uses this data
+
+Businesses that sell mobile top-up and bill payment to migrant workers, for example remittance apps, e-wallets and telcos. Indonesian and Filipino workers in Hong Kong, Taiwan, Malaysia, Singapore, Saudi Arabia, the UAE, South Korea and Japan often pay for mobile credit, electricity and bills for family at home.
+
+IDSL supplies these products to registered businesses through one B2B API, settled in USD or USDT:
+
+- **Indonesia:** mobile credit (pulsa), data packages, PLN electricity tokens, PLN postpaid, BPJS, PDAM water, PGN gas, internet and TV bills, and e-wallet top-up. See [Top-up and bill payment API for Indonesian migrant workers](https://irongatedigital.com/indonesian-migrant-workers-top-up-bill-payment-api).
+- **Philippines:** eload, data, Meralco prepaid electricity, Cignal TV, and GCash and Maya vouchers. See [Eload, bills and e-wallet API for OFWs](https://irongatedigital.com/filipino-ofw-load-bills-e-wallet-api).
+
 ## Files
 
 ### `data/operators.csv`
