@@ -13,6 +13,8 @@ IDSL supplies these products to registered businesses through one B2B API, settl
 - **Indonesia:** mobile credit (pulsa), data packages, PLN electricity tokens, PLN postpaid, BPJS, PDAM water, PGN gas, internet and TV bills, and e-wallet top-up. See [Top-up and bill payment API for Indonesian migrant workers](https://irongatedigital.com/indonesian-migrant-workers-top-up-bill-payment-api).
 - **Philippines:** eload, data, Meralco prepaid electricity, Cignal TV, and GCash and Maya vouchers. See [Eload, bills and e-wallet API for OFWs](https://irongatedigital.com/filipino-ofw-load-bills-e-wallet-api).
 
+Rewards, survey and gift card platforms with users in Indonesia use the same API for e-wallet top-up, airtime, rupiah gift cards, and Indomaret, Alfamart and MAP shopping vouchers. See [Gift Card API](https://irongatedigital.com/gift-card-api).
+
 ## Files
 
 ### `data/operators.csv`
